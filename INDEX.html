@@ -1,9 +1,120 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>cedrick</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cedrick Asusula | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Hello Worldgasasago!</h1>
+
+    
+    <header id="header">
+        <div class="container">
+            <nav>
+                <img src="Image/logo.png" id="logo" alt="Logo">
+                <ul id="navbar">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#resume">Resume</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div id="menu-icon">&#9776;</div>
+            </nav>
+        </div>
+    </header>
+
+    
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Hi! I'm <span class="highlight">Cedrick Asusula</span></h1>
+            <p>Front-End Developer & UI/UX Designer</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <img src="Image/profile.jpg" alt="Profile Photo">
+                <p>
+                    I'm a passionate front-end developer who loves designing clean and user-friendly interfaces.
+                    I enjoy turning creative ideas into responsive and functional websites.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="skills">
+        <div class="container">
+            <h2>My Skills</h2>
+            <div class="skills-list">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">Figma</div>
+                <div class="skill">Responsive Design</div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="project-box">
+                <img src="Image/project1.png" alt="Project 1">
+                <h3>Project Title One</h3>
+                <p>A short description of what your project does and what you built it with.</p>
+            </div>
+
+            <div class="project-box">
+                <img src="Image/project2.png" alt="Project 2">
+                <h3>Project Title Two</h3>
+                <p>Another project description with a few details about features and technologies used.</p>
+            </div>
+
+            
+            <div class="video-container">
+                <h3>Watch My Project Demo</h3>
+                <iframe width="560" height="315" 
+                    src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                    title="Project Video"
+                    frameborder="0"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="resume">
+        <div class="container">
+            <h2>Resume</h2>
+            <p>Download my resume here:</p>
+            <a href="assets/Cedrick_Asusula_Resume.pdf" target="_blank" class="btn">Download PDF</a>
+        </div>
+    </section>
+
+    
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p>If you’d like to work together, feel free to reach out!</p>
+            <a href="mailto:cedrick@example.com" class="btn">Send Email</a>
+        </div>
+    </section>
+
+    
+    <footer>
+        <p>© 2025 Cedrick Asusula | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
